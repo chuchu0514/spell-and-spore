@@ -1,0 +1,48 @@
+name: Bug or crash
+description: Something broke or doesn't do what it says
+labels:
+- bug
+body:
+- type: dropdown
+  id: project
+  attributes:
+    label: Which one?
+    options:
+    - Spellwright
+    - Spore Hordes
+    - Spell & Spore (modpack)
+    - Not sure
+  validations:
+    required: true
+- type: input
+  id: version
+  attributes:
+    label: Version
+    placeholder: 1.0.0
+  validations:
+    required: true
+- type: textarea
+  id: what
+  attributes:
+    label: What happened?
+    description: What you did, what you expected, and what you got. A screenshot or clip helps a lot
+  validations:
+    required: true
+- type: dropdown
+  id: where
+  attributes:
+    label: Where?
+    options:
+    - Singleplayer
+    - Multiplayer, I'm the host
+    - Dedicated server
+- type: textarea
+  id: log
+  attributes:
+    label: Log
+    description: Drag logs/latest.log in here. If the game closed, add the newest file from crash-reports too
+- type: input
+  id: mods
+  attributes:
+    label: Other mods
+    description: Only if you aren't playing the modpack. The names of the big ones are enough

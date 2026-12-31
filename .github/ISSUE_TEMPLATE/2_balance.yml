@@ -1,0 +1,36 @@
+name: Balance or feedback
+description: Too strong, too weak, too confusing, or an idea
+labels:
+- feedback
+body:
+- type: dropdown
+  id: project
+  attributes:
+    label: Which one?
+    options:
+    - Spellwright
+    - Spore Hordes
+    - Spell & Spore (modpack)
+  validations:
+    required: true
+- type: textarea
+  id: what
+  attributes:
+    label: What felt off?
+    description: Name the spell, mob or moment if you can
+  validations:
+    required: true
+- type: input
+  id: day
+  attributes:
+    label: Which day?
+    placeholder: Day 34, second horde
+- type: dropdown
+  id: mode
+  attributes:
+    label: Difficulty
+    options:
+    - Newbie
+    - Normal
+    - Hardcore
+    - Doesn't matter
